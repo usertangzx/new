@@ -1,0 +1,4 @@
+C:/Users/admin/Desktop/CowDataset/images/train/00000184.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000039.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000080.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000026.jpg

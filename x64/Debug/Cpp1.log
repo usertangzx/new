@@ -1,0 +1,7 @@
+﻿   Qt/MSBuild: 3.5.0.0
+   Qt: 6.5.3
+  uic Cpp1.ui
+  Cpp1.cpp
+  main.cpp
+  moc_Cpp1.cpp
+  Cpp1.vcxproj -> F:\QTsrc\Cpp1\x64\Debug\Cpp1.exe

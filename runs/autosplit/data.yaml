@@ -1,0 +1,6 @@
+train: F:/QTsrc/Cpp1/Cpp1/runs/autosplit/train.txt
+val: F:/QTsrc/Cpp1/Cpp1/runs/autosplit/val.txt
+nc: 2
+names:
+- cow
+- others

@@ -1,0 +1,17 @@
+C:/Users/admin/Desktop/CowDataset/images/train/00000059.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000079.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000086.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000168.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000051.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000073.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000112.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000062.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000008.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000066.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000013.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000111.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000054.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000055.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000007.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000015.jpg
+C:/Users/admin/Desktop/CowDataset/images/train/00000257.jpg

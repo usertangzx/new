@@ -1,0 +1,814 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Cpp1Class</class>
+ <widget class="QMainWindow" name="Cpp1Class">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>894</width>
+    <height>572</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Cpp1</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <widget class="QTabWidget" name="btnPrev_2">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>30</y>
+      <width>851</width>
+      <height>481</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>2</number>
+    </property>
+    <widget class="QWidget" name="tab">
+     <attribute name="title">
+      <string>打标页面</string>
+     </attribute>
+     <widget class="QGraphicsView" name="graphicsView">
+      <property name="geometry">
+       <rect>
+        <x>130</x>
+        <y>20</y>
+        <width>360</width>
+        <height>260</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnOpenImage">
+      <property name="geometry">
+       <rect>
+        <x>130</x>
+        <y>340</y>
+        <width>90</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>打开图片</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnsave1">
+      <property name="geometry">
+       <rect>
+        <x>230</x>
+        <y>340</y>
+        <width>90</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>打标完成</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnPrev">
+      <property name="geometry">
+       <rect>
+        <x>130</x>
+        <y>300</y>
+        <width>90</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>上一张</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnNext">
+      <property name="geometry">
+       <rect>
+        <x>230</x>
+        <y>300</y>
+        <width>90</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>下一张</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelClass">
+      <property name="geometry">
+       <rect>
+        <x>340</x>
+        <y>304</y>
+        <width>41</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>类别:</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBoxClass">
+      <property name="geometry">
+       <rect>
+        <x>385</x>
+        <y>300</y>
+        <width>115</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>cow</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>others</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QPushButton" name="btnZoomIn">
+      <property name="geometry">
+       <rect>
+        <x>25</x>
+        <y>70</y>
+        <width>80</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>放大</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnZoomOut">
+      <property name="geometry">
+       <rect>
+        <x>25</x>
+        <y>110</y>
+        <width>80</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>缩小</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnRotateImage">
+      <property name="geometry">
+       <rect>
+        <x>25</x>
+        <y>150</y>
+        <width>80</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>旋转90°</string>
+      </property>
+     </widget>
+     <widget class="QTableWidget" name="tableAnnotationInfo">
+      <property name="geometry">
+       <rect>
+        <x>520</x>
+        <y>20</y>
+        <width>315</width>
+        <height>400</height>
+       </rect>
+      </property>
+      <property name="editTriggers">
+       <set>QAbstractItemView::NoEditTriggers</set>
+      </property>
+      <property name="selectionBehavior">
+       <enum>QAbstractItemView::SelectItems</enum>
+      </property>
+      <property name="columnCount">
+       <number>2</number>
+      </property>
+      <column>
+       <property name="text">
+        <string>图片名</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>标注数量</string>
+       </property>
+      </column>
+     </widget>
+     <widget class="QPushButton" name="btnAddClass">
+      <property name="geometry">
+       <rect>
+        <x>340</x>
+        <y>340</y>
+        <width>75</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>新增类别</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnDeleteClass">
+      <property name="geometry">
+       <rect>
+        <x>425</x>
+        <y>340</y>
+        <width>75</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>删除类别</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="tab_2">
+     <attribute name="title">
+      <string>训练页面</string>
+     </attribute>
+     <widget class="QLineEdit" name="lineEditDataPath">
+      <property name="geometry">
+       <rect>
+        <x>95</x>
+        <y>20</y>
+        <width>245</width>
+        <height>28</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="spinBoxEpochs">
+      <property name="geometry">
+       <rect>
+        <x>95</x>
+        <y>130</y>
+        <width>58</width>
+        <height>26</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>10</number>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="spinBoxBatch">
+      <property name="geometry">
+       <rect>
+        <x>95</x>
+        <y>160</y>
+        <width>58</width>
+        <height>26</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>4</number>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnStartTrain">
+      <property name="geometry">
+       <rect>
+        <x>35</x>
+        <y>260</y>
+        <width>120</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>开始训练</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnStopTrain">
+      <property name="geometry">
+       <rect>
+        <x>35</x>
+        <y>305</y>
+        <width>120</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>停止训练</string>
+      </property>
+     </widget>
+     <widget class="QTextEdit" name="textEditLogs">
+      <property name="geometry">
+       <rect>
+        <x>220</x>
+        <y>150</y>
+        <width>340</width>
+        <height>281</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>Consolas</family>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #001f3f; 
+color: #FFFFFF;
+font-family: 'Consolas'; /* 建议换成这个程序员专用字体 */</string>
+      </property>
+      <property name="lineWrapMode">
+       <enum>QTextEdit::NoWrap</enum>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelLossCurveTitle">
+      <property name="geometry">
+       <rect>
+        <x>580</x>
+        <y>120</y>
+        <width>121</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Loss 曲线：</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelLossCurve">
+      <property name="geometry">
+       <rect>
+        <x>580</x>
+        <y>150</y>
+        <width>251</width>
+        <height>281</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #ffffff;
+border: 1px solid #c8d6e5;
+color: #666666;</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Box</enum>
+      </property>
+      <property name="text">
+       <string>训练结束后显示 loss 曲线</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+      <property name="scaledContents">
+       <bool>false</bool>
+      </property>
+     </widget>
+     <widget class="QTextEdit" name="textEditSplitInfo">
+      <property name="geometry">
+       <rect>
+        <x>360</x>
+        <y>20</y>
+        <width>471</width>
+        <height>95</height>
+       </rect>
+      </property>
+      <property name="font">
+       <font>
+        <family>Microsoft YaHei UI</family>
+        <pointsize>9</pointsize>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #f8fbff;
+border: 1px solid #c8d6e5;
+color: #1f2933;</string>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSelectData">
+      <property name="geometry">
+       <rect>
+        <x>95</x>
+        <y>60</y>
+        <width>120</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>选择 data.yaml</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSelectDataset">
+      <property name="geometry">
+       <rect>
+        <x>220</x>
+        <y>60</y>
+        <width>120</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>选择数据集</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>24</y>
+        <width>81</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>训练配置：</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>130</y>
+        <width>81</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>训练轮次：</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>160</y>
+        <width>81</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>batch size：</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>65</y>
+        <width>81</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>配置来源：</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_5">
+      <property name="geometry">
+       <rect>
+        <x>220</x>
+        <y>120</y>
+        <width>69</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>日志：</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_8">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>190</y>
+        <width>81</width>
+        <height>19</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>imgsz：</string>
+      </property>
+     </widget>
+     <widget class="QSpinBox" name="spinBoxImgsz">
+      <property name="geometry">
+       <rect>
+        <x>95</x>
+        <y>190</y>
+        <width>58</width>
+        <height>26</height>
+       </rect>
+      </property>
+      <property name="minimum">
+       <number>32</number>
+      </property>
+      <property name="maximum">
+       <number>2048</number>
+      </property>
+      <property name="singleStep">
+       <number>32</number>
+      </property>
+      <property name="value">
+       <number>640</number>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="tab_3">
+     <attribute name="title">
+      <string>量化和推理</string>
+     </attribute>
+     <widget class="QGroupBox" name="groupBox">
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>30</y>
+        <width>781</width>
+        <height>191</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QGroupBox {
+    background-color: #f5f6f7; /* 极浅的高级灰背景 */
+    border: 1px solid #dcdfe6; /* 淡淡的灰色边框 */
+    border-radius: 6px;        /* 稍微圆润的边角 */
+    margin-top: 15px;          /* 给顶部的标题留出空间 */
+    font-weight: bold;         /* 标题加粗 */
+    color: #303133;            /* 标题文字颜色 */
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    left: 10px;               /* 标题稍微往右靠一点，不那么拥挤 */
+}</string>
+      </property>
+      <property name="title">
+       <string>模型量化</string>
+      </property>
+     <widget class="QPushButton" name="btnStartQuant">
+      <property name="geometry">
+       <rect>
+         <x>115</x>
+         <y>135</y>
+         <width>150</width>
+         <height>34</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>10</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="text">
+        <string>开始量化</string>
+       </property>
+      </widget>
+     <widget class="QComboBox" name="comboQuantFormat">
+      <property name="geometry">
+       <rect>
+         <x>105</x>
+         <y>92</y>
+         <width>190</width>
+         <height>28</height>
+        </rect>
+       </property>
+       <item>
+        <property name="text">
+         <string>ONNX (通用标准)</string>
+        </property>
+       </item>
+       <item>
+        <property name="text">
+         <string>TensorRT (NVIDIA加速)</string>
+        </property>
+       </item>
+      </widget>
+     <widget class="QTextEdit" name="textEditQuantLog">
+      <property name="geometry">
+       <rect>
+         <x>330</x>
+         <y>30</y>
+         <width>420</width>
+         <height>140</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QTextEdit {
+    background-color: white;
+    color: #222222;
+}</string>
+       </property>
+       <property name="readOnly">
+        <bool>true</bool>
+       </property>
+      </widget>
+     <widget class="QLineEdit" name="lineEditWeightsPath">
+      <property name="geometry">
+       <rect>
+         <x>105</x>
+         <y>30</y>
+         <width>190</width>
+         <height>28</height>
+        </rect>
+       </property>
+      </widget>
+     <widget class="QLabel" name="label_7">
+      <property name="geometry">
+       <rect>
+         <x>10</x>
+         <y>96</y>
+         <width>91</width>
+         <height>19</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>导出格式：</string>
+       </property>
+      </widget>
+     <widget class="QPushButton" name="btnSelectWeights">
+      <property name="geometry">
+       <rect>
+         <x>105</x>
+         <y>60</y>
+         <width>120</width>
+         <height>28</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>选择best.pt</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_6">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>30</y>
+         <width>101</width>
+         <height>19</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>模型权重(.pt)：</string>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QGroupBox" name="groupBox_2">
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>230</y>
+        <width>781</width>
+        <height>191</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QGroupBox {
+    background-color: #f5f6f7; /* 极浅的高级灰背景 */
+    border: 1px solid #dcdfe6; /* 淡淡的灰色边框 */
+    border-radius: 6px;        /* 稍微圆润的边角 */
+    margin-top: 15px;          /* 给顶部的标题留出空间 */
+    font-weight: bold;         /* 标题加粗 */
+    color: #303133;            /* 标题文字颜色 */
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 5px;
+    left: 10px;               /* 标题稍微往右靠一点，不那么拥挤 */
+}</string>
+      </property>
+     <property name="title">
+      <string>批量推理</string>
+     </property>
+      <widget class="QLabel" name="labelValDir">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>24</y>
+         <width>91</width>
+         <height>19</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>图片文件夹：</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelModelPath">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>84</y>
+         <width>91</width>
+         <height>19</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>模型文件：</string>
+       </property>
+      </widget>
+      <widget class="QTextEdit" name="textEditInferenceLog">
+       <property name="geometry">
+       <rect>
+         <x>330</x>
+         <y>30</y>
+         <width>420</width>
+         <height>140</height>
+        </rect>
+       </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QTextEdit {
+    background-color: white;
+    color: #222222;
+}</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnStartInference">
+      <property name="geometry">
+       <rect>
+         <x>105</x>
+         <y>142</y>
+         <width>150</width>
+         <height>34</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>10</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="text">
+        <string>开始批量推理</string>
+       </property>
+      </widget>
+     <widget class="QLineEdit" name="lineEditOnnxPath">
+      <property name="geometry">
+       <rect>
+         <x>105</x>
+         <y>80</y>
+         <width>205</width>
+         <height>28</height>
+        </rect>
+       </property>
+      </widget>
+     <widget class="QPushButton" name="btnSelectValDir">
+      <property name="geometry">
+       <rect>
+         <x>105</x>
+         <y>50</y>
+         <width>130</width>
+         <height>28</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>选择验证集文件夹</string>
+       </property>
+      </widget>
+     <widget class="QLineEdit" name="lineEditValDir">
+      <property name="geometry">
+       <rect>
+         <x>105</x>
+         <y>20</y>
+         <width>205</width>
+         <height>28</height>
+        </rect>
+       </property>
+      </widget>
+     <widget class="QPushButton" name="btnSelectOnnx">
+      <property name="geometry">
+       <rect>
+         <x>105</x>
+         <y>112</y>
+         <width>120</width>
+         <height>28</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>选择模型</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menuBar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>894</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QToolBar" name="mainToolBar">
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+  </widget>
+  <widget class="QStatusBar" name="statusBar"/>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources>
+  <include location="Cpp1.qrc"/>
+ </resources>
+ <connections/>
+</ui>
